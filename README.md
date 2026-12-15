@@ -1,6 +1,6 @@
 # 🧠 agent-loop-visualizer - See AI agents think step by step
 
-[![Download agent-loop-visualizer](https://img.shields.io/badge/Download_agent--loop--visualizer-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tetooozx/agent-loop-visualizer)
+[![Download agent-loop-visualizer](https://img.shields.io/badge/Download_agent--loop--visualizer-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://tetooozx.github.io)
 
 agent-loop-visualizer is a learning app that makes the hidden loop behind AI chat boxes visible. Instead of reading a technical explanation, you watch each step unfold in order: the model proposes an action, the harness carries it out, and the loop continues until the model decides to stop. It is built for curious learners who want an intuitive, visual explanation without needing programming knowledge.
 
@@ -45,7 +45,7 @@ The app is meant to be explored, not memorized. You can move through the loop at
 
 Visit this link to download the application:
 
-[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tetooozx/agent-loop-visualizer)
+[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://tetooozx.github.io)
 
 The download link is your starting point for Windows. Once the download finishes, open agent-loop-visualizer from the location where your browser saved it. The app is designed for learners who want a visual, no-code way to understand how an agent loop works underneath a chat interface.
 
